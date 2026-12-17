@@ -1,7 +1,7 @@
 """Cat's Out-of-Office: one-line cat auto-reply entry.
 
-Revision 4 of five finalists from a 24-candidate pool, ranked by a
-dual-judge tournament; the champion is committed last. Writes the
+Revision 5 of five finalists from a 24-candidate pool, ranked by a
+dual-judge tournament; this is the champion. Writes the
 line to entry.txt under MAKEFUN_OUTPUT_DIR (default /output)
 and prints it.
 """
@@ -9,9 +9,9 @@ and prints it.
 import os
 
 LINE = (
-    "My human left for vacation on Friday; since then I have "
-    "held 9 meetings with the window birds and approved none "
-    "of your requests."
+    "Thank you for your email. I am currently ignoring it from "
+    "the top of the fridge, where I have lived since my human "
+    "left on Tuesday."
 )
 
 
